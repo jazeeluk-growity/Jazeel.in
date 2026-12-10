@@ -1,0 +1,21 @@
+{
+  "name": "Jazeel U K — Business Strategy, Product Management & Digital Transformation",
+  "short_name": "Jazeel U K",
+  "description": "Business strategist, product manager and technology-driven entrepreneur turning ideas into systems.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070b16",
+  "theme_color": "#070b16",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/assets/images/jazeel-portrait.jpg",
+      "sizes": "640x800",
+      "type": "image/jpeg"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "jazeel-portfolio-cms",
+  "version": "1.0.0",
+  "description": "Mobile-first, SEO-friendly portfolio & Insights CMS for Jazeel U K",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node build.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}

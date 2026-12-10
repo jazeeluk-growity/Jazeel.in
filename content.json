@@ -1,0 +1,713 @@
+{
+  "seo": {
+    "siteUrl": "https://jazeeluk.com",
+    "siteName": "Jazeel U K",
+    "title": "Jazeel U K — Business Strategy, Product Management & Digital Transformation",
+    "description": "Jazeel U K — business strategist, product manager and technology-driven entrepreneur turning ideas into systems.",
+    "keywords": "Jazeel U K, Business Strategy, Product Management, Digital Transformation, CHRO, CDO, Scalora, MeeM Academia, Growity, EdTech",
+    "author": "Jazeel U K",
+    "locale": "en_US",
+    "themeColor": "#070b16",
+    "ogTitle": "Jazeel U K — Turning Ideas Into Systems",
+    "ogDescription": "Business strategy, product management, technology and digital transformation.",
+    "ogImage": "/assets/images/jazeel-portrait.jpg",
+    "twitterHandle": "",
+    "googleSiteVerification": "",
+    "robots": "index, follow"
+  },
+  "brand": {
+    "firstName": "JAZEEL",
+    "lastName": "U K",
+    "footerTagline": "Turning Ideas Into Systems. Building Solutions That Create Impact.",
+    "copyright": "© 2026 Jazeel U K. All rights reserved."
+  },
+  "hero": {
+    "eyebrow": "Business Strategy · Product · Digital Transformation",
+    "firstName": "JAZEEL",
+    "lastName": "U K",
+    "prefixTagline": "Building Ideas. Designing Systems.",
+    "rotatingPrefix": "Creating",
+    "rotatingWords": [
+      "Impact",
+      "Systems",
+      "Products",
+      "Growth",
+      "Clarity"
+    ],
+    "summary": "I bring together business strategy, product management, technology, and digital transformation to turn complex ideas into practical solutions.",
+    "primaryCta": {
+      "label": "Explore My Work",
+      "href": "#projects"
+    },
+    "secondaryCta": {
+      "label": "Let’s Connect",
+      "href": "#contact"
+    },
+    "portrait": "/assets/images/jazeel-portrait.jpg",
+    "portraitAlt": "Portrait of Jazeel U K",
+    "portraitWidth": 640,
+    "portraitHeight": 800,
+    "badgeTitle": "CHRO & CDO",
+    "badgeSubtitle": "Scalora"
+  },
+  "marquee": [
+    "Business Strategy",
+    "Product Management",
+    "Digital Transformation",
+    "AI & Technology",
+    "Business Operations",
+    "Referral & Growth",
+    "SaaS Development",
+    "Entrepreneurship"
+  ],
+  "about": {
+    "eyebrow": "About",
+    "headingPrefix": "Turning ideas into",
+    "headingHighlight": "systems",
+    "lead": "Solutions that create impact start with structure. My work moves between strategy and execution — shaping products, streamlining operations and using technology to make organisations work better.",
+    "bio": "Today I work as a Product Manager at MeeM Academia, an online Islamic education platform, where product, operations and business development meet. Alongside it, I take on leadership and digital responsibilities in ventures I help build.",
+    "chips": [
+      "Education Technology",
+      "Product Management",
+      "Business Operations",
+      "Digital Transformation",
+      "Entrepreneurship",
+      "Organisational Development"
+    ]
+  },
+  "experience": {
+    "eyebrow": "Experience",
+    "heading": "A journey across education, technology and enterprise.",
+    "items": [
+      {
+        "period": "Current",
+        "isPast": false,
+        "org": "MeeM EdTech / MeeM Academia",
+        "summary": "Product Management and Referral Management for an online Islamic education platform."
+      },
+      {
+        "period": "Current",
+        "isPast": false,
+        "org": "Growity",
+        "summary": "Human resources, organisational development and digital transformation — people, organisation and digital."
+      },
+      {
+        "period": "Current",
+        "isPast": false,
+        "org": "Scalora",
+        "summary": "CHRO and CDO — people, organisation and digital leadership, with Research & Strategy and digital business projects."
+      },
+      {
+        "period": "2014 – 2024 · Past",
+        "isPast": true,
+        "org": "KVASU",
+        "summary": "Examination administration — the foundation in process discipline and institutional systems."
+      }
+    ]
+  },
+  "organisations": {
+    "eyebrow": "Organisations",
+    "heading": "Where the work happens.",
+    "intro": "Six organisations across education, technology and enterprise. Open any profile for responsibilities and focus areas.",
+    "items": [
+      {
+        "org": "Kerala Veterinary and Animal Sciences University",
+        "short": "KVASU",
+        "mono": "KVASU",
+        "role": "Examination Cell",
+        "loc": "Pookode, Wayanad, Kerala",
+        "dur": "2014 – 2024",
+        "url": "",
+        "logo": "/assets/images/logo-kvasu.png",
+        "logoBg": "rgb(255,255,255)",
+        "logoWidth": 200,
+        "logoHeight": 200,
+        "sum": "A decade in the Examination Cell, supporting university examination administration and academic operations. This is where my foundation in accuracy, documentation and process discipline was built.",
+        "hi": [
+          "Examination coordination and undergraduate examination operations",
+          "Result publication, certificate preparation and issuance coordination",
+          "Participation in coordinating three university convocations"
+        ],
+        "groups": [
+          {
+            "title": "Examination administration",
+            "items": [
+              "Examination coordination and administration",
+              "Undergraduate examination operations",
+              "Coordination of examination-related processes",
+              "Supporting the smooth execution of examination activities"
+            ]
+          },
+          {
+            "title": "Results, records and certificates",
+            "items": [
+              "Result publication coordination",
+              "Certificate preparation and issuance coordination",
+              "Academic records and administrative coordination"
+            ]
+          },
+          {
+            "title": "Convocations",
+            "items": [
+              "Convocation-related coordination",
+              "Participation in coordinating three university convocations"
+            ]
+          }
+        ],
+        "focus": [
+          "Institutional administration",
+          "Academic operations",
+          "Process coordination",
+          "Accuracy and documentation",
+          "Stakeholder coordination",
+          "Operational discipline"
+        ],
+        "init": []
+      },
+      {
+        "org": "Growity",
+        "short": "Growity",
+        "mono": "G",
+        "role": "Human resources, digital transformation and business operations",
+        "loc": "",
+        "dur": "",
+        "url": "https://growity.in",
+        "logo": "/assets/images/logo-growity.png",
+        "logoBg": "rgb(247,245,240)",
+        "logoWidth": 265,
+        "logoHeight": 93,
+        "sum": "Working across human resources and digital transformation at an AI-driven digital marketing, technology and Digital Marketing Academy company, connecting people, processes and technology.",
+        "hi": [
+          "HR strategy, performance systems and KRA and KPI frameworks",
+          "HRMS and CRM initiatives with digital process automation",
+          "Operational planning, digital marketing operations and business development"
+        ],
+        "groups": [
+          {
+            "title": "Human resource and organisational leadership",
+            "items": [
+              "HR strategy and organisational development",
+              "Employee management and coordination",
+              "Team structure and role management",
+              "Performance management systems",
+              "KRA and KPI framework development",
+              "Employee operations and HR processes"
+            ]
+          },
+          {
+            "title": "Digital transformation and technology",
+            "items": [
+              "HRMS planning and development initiatives",
+              "CRM and business workflow initiatives",
+              "Digital process automation",
+              "Technology-enabled operational improvement",
+              "Digital tools for organisational management"
+            ]
+          },
+          {
+            "title": "Business operations and growth",
+            "items": [
+              "Operational planning and coordination",
+              "Internal workflow improvement",
+              "Digital marketing operations",
+              "Business development initiatives",
+              "Cross-functional coordination",
+              "Performance tracking and reporting"
+            ]
+          }
+        ],
+        "focus": [
+          "People leadership",
+          "Digital transformation",
+          "Business operations",
+          "Business growth"
+        ],
+        "init": [
+          "Growity HRMS",
+          "Growity CRM",
+          "KRA & KPI Management",
+          "Business Workflow Automation",
+          "Digital Marketing Academy initiatives"
+        ]
+      },
+      {
+        "org": "MeeM Academia",
+        "short": "MeeM",
+        "mono": "M",
+        "role": "Product Management | Referral Management | Campaign Coordination",
+        "loc": "",
+        "dur": "",
+        "url": "",
+        "logo": "/assets/images/logo-meem-academia.png",
+        "logoBg": "rgb(255,255,255)",
+        "logoWidth": 161,
+        "logoHeight": 70,
+        "sum": "Education-product coordination, referral operations, ambassador engagement and campaign-driven growth, linking academic teams with business outcomes.",
+        "hi": [
+          "Product coordination between academic and business teams",
+          "Referral programme, ambassador onboarding and lead tracking",
+          "Campaign planning, KPI tracking and performance reporting"
+        ],
+        "groups": [
+          {
+            "title": "Product management",
+            "items": [
+              "Product coordination",
+              "Product operations and process monitoring",
+              "Coordination between academic and business teams",
+              "Product-related workflow improvement"
+            ]
+          },
+          {
+            "title": "Referral management",
+            "items": [
+              "Referral programme coordination",
+              "Ambassador onboarding and engagement",
+              "Referral team coordination",
+              "Lead generation and tracking",
+              "Referral performance monitoring",
+              "Closure and conversion tracking"
+            ]
+          },
+          {
+            "title": "Campaign coordination",
+            "items": [
+              "Campaign planning and activation",
+              "Coordination with academic teams",
+              "Campaign engagement monitoring",
+              "Referral campaign performance reporting",
+              "KPI tracking and operational follow-up"
+            ]
+          }
+        ],
+        "focus": [
+          "Product operations",
+          "Referral growth",
+          "Ambassador engagement",
+          "Campaign performance"
+        ],
+        "init": []
+      },
+      {
+        "org": "GOL School (GOLS)",
+        "short": "GOLS",
+        "mono": "GOLS",
+        "role": "Educational operations, academic coordination and growth",
+        "loc": "",
+        "dur": "",
+        "url": "",
+        "logo": "/assets/images/logo-gol-school.png",
+        "logoBg": "rgb(255,255,255)",
+        "logoWidth": 414,
+        "logoHeight": 144,
+        "sum": "Educational and operational work centred on academic coordination, process coordination and growth initiatives in an education setting.",
+        "hi": [
+          "Educational operations and academic coordination",
+          "Growth initiatives and process coordination",
+          "Operational support"
+        ],
+        "groups": [
+          {
+            "title": "Educational operations",
+            "items": [
+              "Educational operations",
+              "Academic coordination",
+              "Process coordination"
+            ]
+          },
+          {
+            "title": "Growth and support",
+            "items": [
+              "Growth initiatives",
+              "Operational support"
+            ]
+          }
+        ],
+        "focus": [
+          "Educational operations",
+          "Academic coordination",
+          "Growth initiatives"
+        ],
+        "init": []
+      },
+      {
+        "org": "Quran Tutor",
+        "short": "QT",
+        "mono": "QT",
+        "role": "Education technology and online learning",
+        "loc": "",
+        "dur": "",
+        "url": "",
+        "logo": "/assets/images/logo-quran-tutor.png",
+        "logoBg": "rgb(255,255,255)",
+        "logoWidth": 394,
+        "logoHeight": 480,
+        "sum": "Education technology and digital learning experience associated with online Quran tutoring and learning delivery.",
+        "hi": [
+          "Online tutoring operations and learning delivery",
+          "Digital learning coordination and student learning experience",
+          "Technology-enabled education"
+        ],
+        "groups": [
+          {
+            "title": "Learning operations",
+            "items": [
+              "Online tutoring operations",
+              "Digital learning coordination",
+              "Educational service delivery"
+            ]
+          },
+          {
+            "title": "Learning experience",
+            "items": [
+              "Learning model coordination",
+              "Technology-enabled education",
+              "Student learning experience"
+            ]
+          }
+        ],
+        "focus": [
+          "Online tutoring",
+          "Digital learning",
+          "Learning delivery models"
+        ],
+        "init": []
+      },
+      {
+        "org": "Scalora",
+        "short": "Scalora",
+        "mono": "S",
+        "role": "CHRO & CDO | Research & Strategy | Digital business",
+        "loc": "",
+        "dur": "",
+        "url": "https://scalora.agency",
+        "logo": "/assets/images/logo-scalora.png",
+        "logoBg": "rgb(11,10,14)",
+        "logoWidth": 320,
+        "logoHeight": 92,
+        "sum": "Leadership across human resources, digital transformation, research and strategy at a digital presence agency that builds websites, manages social media and designs brands.",
+        "hi": [
+          "CHRO: people and organisational strategy, performance and team coordination",
+          "CDO: digital strategy, technology-enabled operations, process improvement",
+          "Research & Strategy: customer behaviour, market intelligence and conversion"
+        ],
+        "groups": [
+          {
+            "title": "CHRO: Chief Human Resources Officer",
+            "items": [
+              "People and organisational strategy",
+              "Human resource development",
+              "Team coordination",
+              "Organisational effectiveness",
+              "Performance and people management"
+            ]
+          },
+          {
+            "title": "CDO: Chief Digital Officer",
+            "items": [
+              "Digital transformation",
+              "Technology-enabled operations",
+              "Digital strategy",
+              "Business process improvement",
+              "Innovation and organisational development"
+            ]
+          },
+          {
+            "title": "Research & Strategy",
+            "items": [
+              "Customer behaviour research",
+              "Market research and trend analysis",
+              "Industry benchmarking and competitive analysis",
+              "Growth opportunity identification",
+              "Customer acquisition strategy",
+              "Sales conversion improvement",
+              "Data-informed strategic recommendations"
+            ]
+          }
+        ],
+        "focus": [
+          "Research-led growth",
+          "Customer acquisition",
+          "Sales conversion",
+          "Digital strategy"
+        ],
+        "init": [
+          "Jazeel UK: Research & Strategy"
+        ]
+      }
+    ]
+  },
+  "research": {
+    "eyebrow": "Scalora · Research & Strategy",
+    "heading": "Research that turns into growth.",
+    "quote": "Driving research-led business growth by transforming customer insights, market intelligence and industry benchmarks into actionable strategies for stronger customer acquisition and sales conversion.",
+    "ctaLabel": "Visit scalora.agency",
+    "ctaUrl": "https://scalora.agency",
+    "pillars": [
+      {
+        "title": "Research and market intelligence",
+        "description": "Customer behaviour, needs and decision patterns; market conditions, trends and emerging opportunities."
+      },
+      {
+        "title": "Business and competitor analysis",
+        "description": "Industry benchmarking, competitive analysis and positioning, with performance gaps identified."
+      },
+      {
+        "title": "Strategic planning",
+        "description": "Growth opportunity identification and data-informed strategic recommendations."
+      },
+      {
+        "title": "Digital business development",
+        "description": "Customer acquisition strategy and sales conversion improvement across the customer journey."
+      },
+      {
+        "title": "Research-driven decisions",
+        "description": "Insight first, then plans, priorities and measurable direction."
+      }
+    ]
+  },
+  "expertise": {
+    "eyebrow": "Expertise",
+    "heading": "Eight disciplines, one way of working.",
+    "items": [
+      {
+        "title": "Product Management",
+        "icon": "M12 2l9 5v10l-9 5-9-5V7z",
+        "description": "Defining, building and shipping products that solve real problems in education technology."
+      },
+      {
+        "title": "Business Strategy",
+        "icon": "M3 17l6-6 4 4 8-8",
+        "description": "Turning vision into priorities, plans and measurable direction."
+      },
+      {
+        "title": "Digital Transformation",
+        "icon": "M4 12a8 8 0 0116 0M12 4v8l5 3",
+        "description": "Modernising how organisations operate through process and technology."
+      },
+      {
+        "title": "AI & Technology",
+        "icon": "M9 3v2M15 3v2M5 9h14v8H5zM9 13h.01M15 13h.01",
+        "description": "Applying AI and modern tooling pragmatically to real workflows."
+      },
+      {
+        "title": "Business Operations",
+        "icon": "M4 6h16M4 12h16M4 18h10",
+        "description": "Building the operational backbone that lets teams execute reliably."
+      },
+      {
+        "title": "HR & Organisational Development",
+        "icon": "M8 8a3 3 0 106 0 3 3 0 00-6 0M4 20c0-4 3-6 7-6s7 2 7 6",
+        "description": "Structuring people, roles and policy so organisations grow with clarity."
+      },
+      {
+        "title": "Referral & Growth Marketing",
+        "icon": "M3 12h6l3-8 3 16 3-8h3",
+        "description": "Designing and managing referral systems that drive sustainable growth."
+      },
+      {
+        "title": "SaaS & Product Development",
+        "icon": "M4 5h16v10H4zM8 19h8",
+        "description": "Taking software ideas from concept to working multi-user products."
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "Projects",
+    "heading": "Selected work.",
+    "intro": "Open any project for details.",
+    "items": [
+      {
+        "title": "Growity HRMS",
+        "category": "Human Resource Management System",
+        "description": "A system to structure HR processes — people records, policies and organisational workflows.",
+        "tags": [
+          "HRMS",
+          "Organisational Systems",
+          "Workflow Automation"
+        ],
+        "url": "https://growity.in"
+      },
+      {
+        "title": "Mahallu Pro",
+        "category": "Community Management SaaS",
+        "description": "Software for managing community and mosque-committee administration.",
+        "tags": [
+          "SaaS",
+          "Community Operations",
+          "Product Design"
+        ],
+        "url": ""
+      },
+      {
+        "title": "MeeM Product Management",
+        "category": "Education Technology Product Operations",
+        "description": "Product and operations work for MeeM Academia’s online Islamic education platform.",
+        "tags": [
+          "EdTech",
+          "Product Operations",
+          "Academic Coordination"
+        ],
+        "url": ""
+      },
+      {
+        "title": "Referral Management",
+        "category": "Referral and Growth Systems",
+        "description": "Referral programme management and the tooling to track and grow it.",
+        "tags": [
+          "Growth Systems",
+          "Ambassadors",
+          "KPI Tracking"
+        ],
+        "url": ""
+      },
+      {
+        "title": "Digital Business Solutions",
+        "category": "Websites & Digital Transformation",
+        "description": "Websites and digital systems built for businesses and institutions.",
+        "tags": [
+          "Digital Transformation",
+          "Web Systems",
+          "Scalora"
+        ],
+        "url": "https://scalora.agency"
+      }
+    ]
+  },
+  "philosophy": {
+    "eyebrow": "Philosophy",
+    "heading": "How I work.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Think strategically"
+      },
+      {
+        "number": "02",
+        "title": "Build structured systems"
+      },
+      {
+        "number": "03",
+        "title": "Simplify complexity"
+      },
+      {
+        "number": "04",
+        "title": "Use technology intelligently"
+      },
+      {
+        "number": "05",
+        "title": "Focus on execution"
+      },
+      {
+        "number": "06",
+        "title": "Create sustainable impact"
+      }
+    ]
+  },
+  "insights": {
+    "eyebrow": "Insights",
+    "heading": "Notes on strategy, product and technology.",
+    "intro": "Practical perspectives from building products, structuring organisations, and leading digital transformation.",
+    "categories": [
+      "All",
+      "Business Strategy",
+      "Product Management",
+      "Artificial Intelligence",
+      "Entrepreneurship",
+      "Technology",
+      "Leadership",
+      "Digital Transformation"
+    ],
+    "articles": [
+      {
+        "id": "turning-ideas-into-systems",
+        "slug": "turning-ideas-into-systems",
+        "title": "Turning Ideas Into Systems: Why Structure Beats Hustle",
+        "category": "Business Strategy",
+        "excerpt": "Great ideas rarely fail from lack of ambition; they stall when operations, roles, and feedback loops are left informal. Here is how to build repeatable systems from day one.",
+        "coverImage": "",
+        "tags": [
+          "Systems Thinking",
+          "Business Operations",
+          "Execution"
+        ],
+        "publishedAt": "2026-11-18",
+        "updatedAt": "2026-11-18",
+        "featured": true,
+        "status": "published",
+        "content": "## Why Structure Matters More Than Speed\n\nEarly-stage ventures often equate speed with improvisation. While moving fast helps validate an idea, sustained growth requires **predictable systems** — clear ownership, documented workflows, and measurable KPIs.\n\n### Three Pillars of an Operational System\n\n1. **Clarity of Roles** — Every team member should know what outcomes they own, not just what tasks they complete.\n2. **Connected Workflows** — Information should move cleanly from customer inquiry to delivery without manual chasing.\n3. **Feedback & Measurement** — KRA and KPI frameworks work best when they illuminate bottlenecks early rather than punish teams late.\n\n> Solutions that create lasting impact start with structure. When the system carries the routine load, leaders can focus on strategy and innovation.\n\n### Practical First Steps\n\n- Map your highest-friction weekly process end-to-end.\n- Identify where handoffs break between teams.\n- Automate or standardise the repeatable 80% before adding new tools."
+      },
+      {
+        "id": "bridging-academics-and-product-in-edtech",
+        "slug": "bridging-academics-and-product-in-edtech",
+        "title": "Bridging Academic Teams and Product Operations in EdTech",
+        "category": "Product Management",
+        "excerpt": "Online education succeeds when pedagogical quality and product execution move together. Lessons from coordinating academic delivery, referral growth, and learner experience.",
+        "coverImage": "",
+        "tags": [
+          "EdTech",
+          "Product Operations",
+          "Referral Growth"
+        ],
+        "publishedAt": "2026-10-29",
+        "updatedAt": "2026-10-29",
+        "featured": true,
+        "status": "published",
+        "content": "## Where Education Meets Product Management\n\nIn education technology, the product is never just the software interface — it is the **entire learning journey**, from discovery and onboarding to classroom delivery and ongoing engagement.\n\n### Aligning Academic and Business Outcomes\n\n- **Shared Visibility**: Academic coordinators and growth teams need shared definitions of student activation and retention.\n- **Campaign Readiness**: Every referral or acquisition campaign must be backed by operational capacity on the teaching and onboarding side.\n- **Continuous Iteration**: Structured feedback from ambassadors, parents, and educators informs better product decisions faster than assumptions.\n\nWhen product management sits between academic excellence and operational discipline, growth becomes both measurable and sustainable."
+      },
+      {
+        "id": "research-led-growth-customer-conversion",
+        "slug": "research-led-growth-customer-conversion",
+        "title": "Research-Led Growth: Turning Market Intelligence Into Conversion",
+        "category": "Digital Transformation",
+        "excerpt": "Before redesigning a funnel or scaling ad spend, understand how your customer actually decides. A practical framework from Research & Strategy at Scalora.",
+        "coverImage": "",
+        "tags": [
+          "Research & Strategy",
+          "Conversion",
+          "Market Intelligence"
+        ],
+        "publishedAt": "2026-10-05",
+        "updatedAt": "2026-10-05",
+        "featured": false,
+        "status": "published",
+        "content": "## Insight Before Execution\n\nToo many digital initiatives jump straight into design or campaigns without answering the foundational questions: *Who is the buyer, what triggers their search, and what makes them hesitate?*\n\n### A Four-Stage Research Loop\n\n1. **Customer Behaviour Analysis** — Study real objections, search intent, and decision timelines.\n2. **Competitor Benchmarking** — Identify positioning gaps where your brand can own a clearer promise.\n3. **Journey Friction Audit** — Find where trust drops between landing page, inquiry form, and sales follow-up.\n4. **Measurable Strategy** — Translate insights into concrete messaging, UX, and conversion priorities.\n\nResearch is not an academic exercise — when done right, it is the shortest path to higher conversion."
+      },
+      {
+        "id": "designing-hrms-teams-actually-use",
+        "slug": "designing-hrms-teams-actually-use",
+        "title": "Designing HR & Workflow Tools That Teams Actually Adopt",
+        "category": "Leadership",
+        "excerpt": "Software fails when it mirrors bureaucracy instead of real work. Reflections from building KRA/KPI systems and HRMS workflows across growing teams.",
+        "coverImage": "",
+        "tags": [
+          "HRMS",
+          "Leadership",
+          "Organisational Development"
+        ],
+        "publishedAt": "2026-09-14",
+        "updatedAt": "2026-09-14",
+        "featured": false,
+        "status": "published",
+        "content": "## People First, Software Second\n\nIntroducing an HRMS or CRM rarely transforms an organisation on its own. Adoption happens when the tool makes daily coordination **easier** for employees and managers alike.\n\n### Principles Behind Effective Internal Tools\n\n- **Reduce Duplicate Entry**: Connect attendance, roles, KRAs, and approvals into one source of truth.\n- **Keep Interfaces Focused**: Give teams clear actions instead of overwhelming dashboards.\n- **Pair Policy with Tooling**: Clarify expectations in plain language before encoding them into workflows.\n\nDigital transformation is ultimately about empowering people to execute with less friction and greater clarity."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "headingPrefix": "Have an Idea? Let’s Build Something",
+    "headingHighlight": "Meaningful",
+    "email": "jazeel@scalora.agency",
+    "phoneDisplay": "+91 99956 16377",
+    "phoneRaw": "+919995616377",
+    "whatsappUrl": "https://wa.me/919995616377",
+    "linkedinDisplay": "jazeel-uk",
+    "linkedinUrl": "https://linkedin.com/in/jazeel-uk-247873331",
+    "topics": [
+      "Collaboration inquiry",
+      "Product / consulting",
+      "Speaking or advisory",
+      "Something else"
+    ]
+  }
+}
